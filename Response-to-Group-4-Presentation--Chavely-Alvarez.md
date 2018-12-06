@@ -1,0 +1,13 @@
+Chavely Alvarez
+Professor Felice
+Medst 255
+December 4, 2018
+
+
+				           Group 4 Presentation Response 
+
+	Group 4’s presentation on Michu Kaku’s “The Future of the Computer: Mind over Matter” broke down Kaku’s ideas on future new technologies and asked insightful questions on the future of humanity and technology. One question the group asked was “Will the developing technology and future technology help humanity grow and move on to better things or will it make us more reliant on technology and deplete jobs?” 
+	Considering all of the possible new technologies that Kaku brings up in this chapter it is hard to make one exact decision on what the effects of advanced technology will do to humanity. Both sides of the question can be looked at, examined and can possibly exist at the same time. Using one of his examples, we can examine how a particular new technology can both help humanity grow and make us more reliant as well as deplete jobs.
+	The driverless car is a great example of a new technology that is both helping humanity grow, as well as making us more reliant and depleting jobs. Driverless cars are already becoming something that people see on the road, mainly with the brand Tesla, which is known for having the driverless option. The reason this new technology can help humanity is that it will decrease the number of accidents that occur on the road daily, it can be a lifesaving technology that will prove to be essential in the future. Kaku believes this will change the way the roads work by eliminating traffic jams and helping drivers that are either under the influence or falling asleep, some of the largest causes of accidents. 
+	However, this can also make people more reliant on technology and although that is the goal with the driverless car it can also show to be dangerous. The main reason why this can be dangerous is that people will stop learning to drive efficiently and rely too much on the fact that the car can drive itself. If the computer or GPS were to ever stop working, the driver wouldn’t be able to properly drive the car to its destination, making the efficiency of the driverless car redundant. Another negative outcome of the driverless car is that it will deplete jobs from people like taxi drivers, Uber drivers, and chauffeurs. The fact that these cars will be able to drive themselves will remove the need for anyone to be behind the wheel or at least decrease the demand for it. The development of driverless cars can be seen as both negative and positive but it will undeniably change the way people see a mundane task like driving. 
+
